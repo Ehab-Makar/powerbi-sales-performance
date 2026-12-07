@@ -1,0 +1,91 @@
+product_id,product_name,category,brand,unit_cost_aed,list_price_aed
+P001,Orbit Home 101,Home Appliances,Orbit,1697.04,2208.18
+P002,Vertex Office 102,Office Equipment,Vertex,2642.9,3348.52
+P003,Zenith Audio 103,Audio,Zenith,1188.71,1431.44
+P004,Pulse Smart 104,Smart Home,Pulse,3922.7,5078.73
+P005,Astra Accessories 105,Accessories,Astra,440.59,662.1
+P006,Nova Consumer 106,Consumer Electronics,Nova,1918.12,2297.74
+P007,Orbit Home 107,Home Appliances,Orbit,1673.51,2226.86
+P008,Vertex Office 108,Office Equipment,Vertex,2425.19,2932.69
+P009,Zenith Audio 109,Audio,Zenith,2482.62,2884.44
+P010,Pulse Smart 110,Smart Home,Pulse,3771.05,5038.9
+P011,Astra Accessories 111,Accessories,Astra,3201.41,4424.65
+P012,Nova Consumer 112,Consumer Electronics,Nova,4199.29,5283.61
+P013,Orbit Home 113,Home Appliances,Orbit,1723.91,2316.24
+P014,Vertex Office 114,Office Equipment,Vertex,1800.51,2272.38
+P015,Zenith Audio 115,Audio,Zenith,3392.71,4081.97
+P016,Pulse Smart 116,Smart Home,Pulse,2788.53,3661.5
+P017,Astra Accessories 117,Accessories,Astra,1435.0,1955.78
+P018,Nova Consumer 118,Consumer Electronics,Nova,2165.59,2743.81
+P019,Orbit Home 119,Home Appliances,Orbit,1509.16,2059.76
+P020,Vertex Office 120,Office Equipment,Vertex,1453.77,1725.06
+P021,Zenith Audio 121,Audio,Zenith,447.95,547.06
+P022,Pulse Smart 122,Smart Home,Pulse,2752.72,3579.64
+P023,Astra Accessories 123,Accessories,Astra,2338.57,3543.68
+P024,Nova Consumer 124,Consumer Electronics,Nova,1912.68,2374.07
+P025,Orbit Home 125,Home Appliances,Orbit,306.37,399.4
+P026,Vertex Office 126,Office Equipment,Vertex,2001.28,2498.56
+P027,Zenith Audio 127,Audio,Zenith,603.12,727.29
+P028,Pulse Smart 128,Smart Home,Pulse,2995.82,3945.86
+P029,Astra Accessories 129,Accessories,Astra,1521.46,2294.8
+P030,Nova Consumer 130,Consumer Electronics,Nova,2700.86,3484.71
+P031,Orbit Home 131,Home Appliances,Orbit,1288.94,1629.63
+P032,Vertex Office 132,Office Equipment,Vertex,1644.05,2081.13
+P033,Zenith Audio 133,Audio,Zenith,3965.94,4820.1
+P034,Pulse Smart 134,Smart Home,Pulse,2066.44,2683.84
+P035,Astra Accessories 135,Accessories,Astra,2701.79,4026.26
+P036,Nova Consumer 136,Consumer Electronics,Nova,644.27,772.94
+P037,Orbit Home 137,Home Appliances,Orbit,2287.04,3082.17
+P038,Vertex Office 138,Office Equipment,Vertex,94.16,114.06
+P039,Zenith Audio 139,Audio,Zenith,757.34,882.5
+P040,Pulse Smart 140,Smart Home,Pulse,3909.04,5038.19
+P041,Astra Accessories 141,Accessories,Astra,810.61,1102.73
+P042,Nova Consumer 142,Consumer Electronics,Nova,3318.15,4038.93
+P043,Orbit Home 143,Home Appliances,Orbit,2354.06,2953.62
+P044,Vertex Office 144,Office Equipment,Vertex,1063.79,1301.98
+P045,Zenith Audio 145,Audio,Zenith,753.95,887.43
+P046,Pulse Smart 146,Smart Home,Pulse,838.06,1088.88
+P047,Astra Accessories 147,Accessories,Astra,1565.01,2273.79
+P048,Nova Consumer 148,Consumer Electronics,Nova,2534.77,3239.58
+P049,Orbit Home 149,Home Appliances,Orbit,3604.07,4842.46
+P050,Vertex Office 150,Office Equipment,Vertex,3149.02,3786.69
+P051,Zenith Audio 151,Audio,Zenith,857.07,1052.66
+P052,Pulse Smart 152,Smart Home,Pulse,2371.95,3188.14
+P053,Astra Accessories 153,Accessories,Astra,59.32,91.91
+P054,Nova Consumer 154,Consumer Electronics,Nova,1394.58,1667.09
+P055,Orbit Home 155,Home Appliances,Orbit,638.81,806.78
+P056,Vertex Office 156,Office Equipment,Vertex,2302.99,2890.5
+P057,Zenith Audio 157,Audio,Zenith,70.87,86.3
+P058,Pulse Smart 158,Smart Home,Pulse,1295.21,1752.8
+P059,Astra Accessories 159,Accessories,Astra,102.29,140.05
+P060,Nova Consumer 160,Consumer Electronics,Nova,211.46,270.66
+P061,Orbit Home 161,Home Appliances,Orbit,601.54,802.31
+P062,Vertex Office 162,Office Equipment,Vertex,1407.07,1705.45
+P063,Zenith Audio 163,Audio,Zenith,1525.26,1838.1
+P064,Pulse Smart 164,Smart Home,Pulse,1867.56,2472.72
+P065,Astra Accessories 165,Accessories,Astra,2351.18,3321.74
+P066,Nova Consumer 166,Consumer Electronics,Nova,684.96,865.29
+P067,Orbit Home 167,Home Appliances,Orbit,3965.55,5063.32
+P068,Vertex Office 168,Office Equipment,Vertex,925.65,1101.52
+P069,Zenith Audio 169,Audio,Zenith,398.79,479.43
+P070,Pulse Smart 170,Smart Home,Pulse,2449.75,3141.45
+P071,Astra Accessories 171,Accessories,Astra,1667.37,2577.34
+P072,Nova Consumer 172,Consumer Electronics,Nova,1998.33,2438.18
+P073,Orbit Home 173,Home Appliances,Orbit,2991.41,3721.53
+P074,Vertex Office 174,Office Equipment,Vertex,1915.33,2285.89
+P075,Zenith Audio 175,Audio,Zenith,2336.42,2882.31
+P076,Pulse Smart 176,Smart Home,Pulse,3026.63,4261.28
+P077,Astra Accessories 177,Accessories,Astra,3127.59,4846.16
+P078,Nova Consumer 178,Consumer Electronics,Nova,1538.88,1959.21
+P079,Orbit Home 179,Home Appliances,Orbit,3397.35,4308.06
+P080,Vertex Office 180,Office Equipment,Vertex,169.42,211.87
+P081,Zenith Audio 181,Audio,Zenith,2858.98,3498.18
+P082,Pulse Smart 182,Smart Home,Pulse,1797.82,2548.26
+P083,Astra Accessories 183,Accessories,Astra,2166.4,2989.86
+P084,Nova Consumer 184,Consumer Electronics,Nova,794.13,998.64
+P085,Orbit Home 185,Home Appliances,Orbit,58.25,74.1
+P086,Vertex Office 186,Office Equipment,Vertex,1560.15,1890.59
+P087,Zenith Audio 187,Audio,Zenith,2212.97,2699.05
+P088,Pulse Smart 188,Smart Home,Pulse,1988.35,2806.68
+P089,Astra Accessories 189,Accessories,Astra,3175.98,4693.66
+P090,Nova Consumer 190,Consumer Electronics,Nova,990.63,1210.37

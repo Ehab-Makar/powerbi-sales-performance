@@ -1,0 +1,70 @@
+-- =============================================================
+-- Sales Performance - DAX measure library
+-- Requires: Date table marked as date table; relationships per docs/data-model.md
+-- =============================================================
+
+-- ---------- Base ----------
+Net Revenue = SUM ( fact_order_line[net_revenue_aed] )
+COGS        = SUM ( fact_order_line[cogs_aed] )
+Gross Profit = [Net Revenue] - [COGS]
+Gross Margin % = DIVIDE ( [Gross Profit], [Net Revenue] )
+Units Sold  = SUM ( fact_order_line[quantity] )
+Orders      = DISTINCTCOUNT ( fact_order_line[order_id] )
+Avg Order Value = DIVIDE ( [Net Revenue], [Orders] )
+Return Rate % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( fact_order_line ), fact_order_line[line_status] = "Returned" ),
+    COUNTROWS ( fact_order_line )
+)
+
+-- ---------- Time intelligence ----------
+Revenue PY      = CALCULATE ( [Net Revenue], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Revenue YoY Δ   = [Net Revenue] - [Revenue PY]
+Revenue YoY %   = DIVIDE ( [Revenue YoY Δ], [Revenue PY] )
+Revenue YTD     = TOTALYTD ( [Net Revenue], 'Date'[Date] )
+Revenue YTD PY  = TOTALYTD ( [Net Revenue], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Margin % PY     = CALCULATE ( [Gross Margin %], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+Revenue 3M Rolling =
+CALCULATE ( [Net Revenue], DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -3, MONTH ) )
+
+-- ---------- Targets & variance ----------
+Target Revenue = SUM ( targets_monthly[target_revenue_aed] )
+-- Targets are monthly x region; relate Month Key + region through a bridge or
+-- compare at month grain only.
+Attainment % = DIVIDE ( [Net Revenue], [Target Revenue] )
+Variance to Target = [Net Revenue] - [Target Revenue]
+
+-- ---------- Pareto (80/20) ----------
+Product Revenue Pareto % =
+VAR Cur = [Net Revenue]
+RETURN
+DIVIDE (
+    SUMX ( FILTER ( ALLSELECTED ( dim_product[product_name] ), [Net Revenue] >= Cur ), [Net Revenue] ),
+    CALCULATE ( [Net Revenue], ALLSELECTED ( dim_product[product_name] ) )
+)
+
+-- ---------- Pipeline ----------
+Pipeline Value = SUM ( fact_pipeline[amount_aed] )
+Won Deals  = CALCULATE ( COUNTROWS ( fact_pipeline ), fact_pipeline[stage] = "Closed Won" )
+Lost Deals = CALCULATE ( COUNTROWS ( fact_pipeline ), fact_pipeline[stage] = "Closed Lost" )
+Win Rate % = DIVIDE ( [Won Deals], [Won Deals] + [Lost Deals] )
+Avg Deal Size = CALCULATE ( AVERAGE ( fact_pipeline[amount_aed] ), fact_pipeline[stage] = "Closed Won" )
+
+Avg Sales Cycle Days =
+CALCULATE (
+    AVERAGEX ( fact_pipeline, DATEDIFF ( fact_pipeline[created_date], fact_pipeline[close_date], DAY ) ),
+    fact_pipeline[stage] = "Closed Won"
+)
+
+-- ---------- Ranking / formatting ----------
+Rep Revenue Rank = RANKX ( ALLSELECTED ( dim_sales_rep[rep_name] ), [Net Revenue], , DESC, DENSE )
+
+Attainment Color =
+VAR A = [Attainment %]
+RETURN SWITCH ( TRUE(), ISBLANK ( A ), "#9CA3AF", A >= 1, "#269B70", A >= 0.9, "#E5A000", "#D64545" )
+
+-- ---------- Dynamic title ----------
+Sales Title =
+"Sales | " & COALESCE ( SELECTEDVALUE ( dim_customer[emirate] ), "All Emirates" ) &
+" | " & FORMAT ( MAX ( 'Date'[Date] ), "mmm yyyy" )
